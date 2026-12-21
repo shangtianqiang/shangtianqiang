@@ -111,13 +111,6 @@
 
 ---
 
-## 📈 GitHub 数据
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shangtianqiang&show_icons=true&hide_border=true&count_private=true&theme=graywhite" alt="GitHub 数据" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shangtianqiang&layout=compact&hide_border=true&langs_count=8&theme=graywhite" alt="常用语言" />
-</p>
-
 <div align="center">
 
 *让 AI 真正进入业务与数据决策* ✨
